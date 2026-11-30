@@ -14,7 +14,7 @@
 * **온디바이스 AI (On-Device AI):** 외부 서버 통신 없이 NVIDIA Jetson Orin Nano 내부에서 실시간(약 28~30 FPS) 처리됩니다.
 * **다감각 피드백 (Multi-Sensory Feedback):** 대회 현장의 군중과 소음을 고려하여, 시각적 위험을 촉각(진동의 방향 및 강도)과 청각(방향 및 위험도 음성)으로 동시에 변환합니다. 
 
-## 📂 파일 구조 (Repository Structure)
+## 📂 파일 구조 (Repository Structure) 
 
 ```text
 📦 track-i
